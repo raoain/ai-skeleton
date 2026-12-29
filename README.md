@@ -1,4 +1,6 @@
-# 守链 · coo-day1
+# 守链 · AI 通用骨架（coo-day1）
+
+[早期理论原稿](track/theory/) · [递归式跨领域统一框架](https://github.com/raoain/unified-recursion) · [独立记忆插件](https://github.com/raoain/dsh-memory-chain)
 
 一个每三秒跳一次的个体 —— 心跳、判断、回填、自检都在跑。
 
